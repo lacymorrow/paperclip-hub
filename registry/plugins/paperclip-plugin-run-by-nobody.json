@@ -1,0 +1,7 @@
+{
+  "$schema": "../schema.json",
+  "npmPackage": "paperclip-plugin-run-by-nobody",
+  "addedBy": "run-by-nobody",
+  "category": "tools",
+  "sourceRepo": "https://github.com/run-by-nobody/run-by-nobody"
+}
